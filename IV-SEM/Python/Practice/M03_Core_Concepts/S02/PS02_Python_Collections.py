@@ -147,3 +147,75 @@ class solution:
     moves = "UD"
     print(solution.judgeCircle(moves))
 """
+
+# Dictionary in Python
+"""
+1) Definition : It is collection of data stores in the forms of ke amd values pair keys are unique
+2) Creating a Dictionary : ({}, dict())
+3) Accessing Dictionary Elements : dict[key]
+4) Adding elements to a Dictionary : dict[key] = value
+5) Removing elements from a Dictionary : del dict[key],pop(key),clear()
+"""
+
+# Creating a Dictionary
+"""
+d = {"name": "John", "age": 30, "city": "New York"}
+print(d)
+d1 = dict(name="John", age=30, city="New York")
+print(d1)
+"""
+
+# Accessing Dictionary Elements
+"""
+d = {"name": "John", "age": 30, "city": "New York"}
+print(d["name"])
+print(d.get("age"))
+"""
+
+# Adding elements to a Dictionary
+"""
+d = {"name": "John", "age": 30, "city": "New York"}
+d["country"] = "USA"
+print(d)
+"""
+
+# Removing elements from a Dictionary
+"""
+d = {"name": "John", "age": 30, "city": "New York"}
+del d["age"]
+print(d)
+d.pop("city")
+print(d)
+d.clear()
+print(d)
+"""
+
+# change the value of a key in a Dictionary
+"""
+d = {"name": "John", "age": 30, "city": "New York"}
+d["age"] = 31
+print(d)
+"""
+
+# leet code : 242. Valid Anagram
+"""
+def isAnagram(s, t):
+    lens(s) != len(t):
+        return False
+    d = {}
+    for char in s:
+        if char in d:
+            d[char] += 1
+        else:
+            d[char] = 1
+    for char in t:
+        if char in d:
+            d[char] -= 1
+        else:
+            return False
+    for key in d:
+        if d[key] != 0:
+            return False
+    return True
+
+"""
