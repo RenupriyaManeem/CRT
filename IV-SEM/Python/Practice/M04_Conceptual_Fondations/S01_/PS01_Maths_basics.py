@@ -85,3 +85,12 @@ def check_perfect_number(n):
     return "Perfect Number" if s == n else "Not a Perfect Number"
 print(check_perfect_number(int(input("Enter a number: "))))
 """
+
+# Leet Code 1979 : Find Greatest Common Divisor of Array
+"""
+def find_gcd(nums):
+    from math import gcd
+    from functools import reduce
+    return reduce(gcd, nums)
+print(find_gcd([2, 4, 6, 8, 10]))
+"""
